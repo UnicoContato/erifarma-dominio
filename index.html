@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Erifarma Drogarias - Cuidando de você desde 1999. Medicamentos, perfumaria, manipulação e atendimento 24h em Cravinhos/SP.">
+<meta name="keywords" content="farmácia, drogaria, medicamentos, Cravinhos, Erifarma, manipulação, perfumaria">
+<meta name="author" content="Erifarma Drogarias">
+<meta property="og:title" content="Erifarma Drogarias | Cuidando de Você">
+<meta property="og:description" content="Há mais de 25 anos cuidando da saúde e bem-estar da nossa comunidade em Cravinhos/SP.">
+<meta property="og:image" content="https://erifarma.app.br/img/1.jpeg">
+<meta property="og:url" content="https://erifarma.app.br">
+<meta property="og:type" content="website">
+<title>Erifarma Drogarias | Cuidando de Você</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: { DEFAULT: '#1B2D6B', light: '#2a4299', dark: '#111d45' },
+        accent: { DEFAULT: '#F5C400', light: '#FFD740', dark: '#c9a000' },
+      },
+      fontFamily: {
+        sans: ['Outfit', 'sans-serif'],
+        display: ['Syne', 'sans-serif'],
+      }
+    }
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans bg-gray-950 text-white scroll-smooth">
+
+<header id="header">
+  <div class="header-inner">
+    <a href="#inicio" class="logo-text">
+      <span class="logo-e">E</span>rifarma
+      <span class="logo-sub">DROGARIAS</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio" class="nav-link">Início</a>
+      <a href="#sobre" class="nav-link">Sobre Nós</a>
+      <a href="#servicos" class="nav-link">Serviços</a>
+      <a href="#galeria" class="nav-link">Galeria</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+    <a href="https://wa.me/5516993635724" target="_blank" class="btn-whatsapp">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      <span>Peça pelo WhatsApp</span>
+    </a>
+    <button id="menuBtn" class="menu-btn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section id="inicio" class="hero-section">
+  <div class="hero-bg" style="background-image: url('img/1.jpeg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge reveal">Desde 1999 · Cravinhos/SP</div>
+    <h1 class="hero-title reveal reveal-delay-1">
+      <span class="logo-e-hero">E</span>rifarma
+      <br><span class="hero-sub">Drogarias</span>
+    </h1>
+    <p class="hero-desc reveal reveal-delay-2">Cuidando da sua saúde e bem-estar com dedicação, qualidade e carinho.</p>
+    <div class="hero-actions reveal reveal-delay-3">
+      <a href="https://wa.me/5516993635724" target="_blank" class="btn-cta">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        Faça seu Pedido
+      </a>
+      <a href="#sobre" class="btn-outline">Conheça a Erifarma</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Role para baixo</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<section id="sobre" class="section-sobre">
+  <div class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Nossa História</span>
+      <h2 class="section-title">Sobre <span class="text-accent">Nós</span></h2>
+    </div>
+    <div class="sobre-grid">
+      <div class="sobre-text reveal reveal-delay-1">
+        <p>A Erifarma Drogarias nasceu em 07 de abril de 1999, criada a partir de um sonho — o sonho de cuidar e servir a nossa comunidade. Implantamos nossa primeira farmácia no centro da cidade, e logo ela tornou-se referência de qualidade e atendimento.</p>
+        <p>Buscando inovar sempre, em apenas 6 meses implantamos o atendimento 24h, uma revolução no mercado farmacêutico local. Ao longo dos anos, expandimos para novos bairros e inauguramos nossa farmácia de manipulação, atendendo individualmente cada paciente com fórmulas prescritas de homeopatia, alopatia e fitoterapia.</p>
+        <p>Essa é a nossa história, nascida de um sonho, construída com dedicação, e que continuará crescendo — trazendo soluções e inovações farmacêuticas que aumentam cada dia mais a qualidade de vida dos nossos clientes.</p>
+      </div>
+      <div class="sobre-mvv reveal reveal-delay-2">
+        <div class="mvv-card">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <div>
+            <h3>Missão</h3>
+            <p>Compromisso em cuidar da saúde das pessoas, visando qualidade de vida e bem-estar, sempre prontos para servir com segurança e satisfação.</p>
+          </div>
+        </div>
+        <div class="mvv-card">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+          </div>
+          <div>
+            <h3>Visão</h3>
+            <p>Ser referência no mercado farmacêutico como a farmácia que supera expectativas, garantindo segurança, qualidade e excelência nos processos.</p>
+          </div>
+        </div>
+        <div class="mvv-card">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <div>
+            <h3>Valores</h3>
+            <p>Respeito · Educação · Eficiência · Honestidade · Atenção ao ser humano · Credibilidade · Qualidade · Profissionalismo</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-row reveal reveal-delay-3">
+      <div class="stat-item">
+        <span class="stat-number">+25</span>
+        <span class="stat-label">Anos de História</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4</span>
+        <span class="stat-label">Unidades</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">24h</span>
+        <span class="stat-label">Atendimento</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Comprometidos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="section-servicos">
+  <div class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">O que oferecemos</span>
+      <h2 class="section-title">Nossos <span class="text-accent">Serviços</span></h2>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card reveal reveal-delay-1">
+        <div class="servico-icon-wrap">
+          <svg class="w-12 h-12" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path fill="none" d="M0 0H24V24H0z"/><path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z"/></g></svg>
+        </div>
+        <h3>Medicamentos</h3>
+        <p>Amplo estoque de medicamentos éticos, genéricos e similares. Atendimento farmacêutico especializado para orientar o uso correto e seguro dos seus medicamentos.</p>
+        <div class="servico-tags">
+          <span>Éticos</span><span>Genéricos</span><span>Manipulados</span>
+        </div>
+      </div>
+      <div class="servico-card reveal reveal-delay-2">
+        <div class="servico-icon-wrap">
+          <svg class="w-12 h-12" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 442" xml:space="preserve"><g><path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z"/><path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z"/></g></svg>
+        </div>
+        <h3>Perfumaria & Beleza</h3>
+        <p>Linha completa de cosméticos, produtos de perfumaria, dermocosméticos e higiene pessoal das melhores marcas nacionais e internacionais.</p>
+        <div class="servico-tags">
+          <span>Cosméticos</span><span>Dermocosméticos</span><span>Higiene</span>
+        </div>
+      </div>
+      <div class="servico-card reveal reveal-delay-3">
+        <div class="servico-icon-wrap">
+          <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Atendimento Especializado</h3>
+        <p>Equipe de farmacêuticos e profissionais da saúde prontos para orientar, vacinar e cuidar de você. Atendimento 24h em nossa unidade central.</p>
+        <div class="servico-tags">
+          <span>24h</span><span>Vacinação</span><span>Entrega Rápida</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="section-galeria">
+  <div class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Nossas Unidades</span>
+      <h2 class="section-title">Nossa <span class="text-accent">Galeria</span></h2>
+    </div>
+    <div class="galeria-grid">
+      <div class="galeria-item reveal" style="--delay: 0s">
+        <img src="img/1.jpeg" alt="Fachada Erifarma" loading="lazy">
+        <div class="galeria-overlay"><span>Fachada</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.1s">
+        <img src="img/2.jpeg" alt="Interior Erifarma" loading="lazy">
+        <div class="galeria-overlay"><span>Medicamentos</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.2s">
+        <img src="img/3.jpeg" alt="Interior Erifarma" loading="lazy">
+        <div class="galeria-overlay"><span>Atendimento</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.3s">
+        <img src="img/4.jpeg" alt="Seção Medicamentos" loading="lazy">
+        <div class="galeria-overlay"><span>Medicamentos</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.4s">
+        <img src="img/5.jpeg" alt="Dermocosméticos" loading="lazy">
+        <div class="galeria-overlay"><span>Dermocosméticos</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.5s">
+        <img src="img/6.jpeg" alt="Beleza" loading="lazy">
+        <div class="galeria-overlay"><span>Beleza</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.6s">
+        <img src="img/7.jpeg" alt="Longevidade" loading="lazy">
+        <div class="galeria-overlay"><span>Longevidade</span></div>
+      </div>
+      <div class="galeria-item reveal" style="--delay: 0.7s">
+        <img src="img/8.jpeg" alt="Caixa" loading="lazy">
+        <div class="galeria-overlay"><span>Caixa</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section-contato">
+  <div class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Onde Estamos</span>
+      <h2 class="section-title">Contato & <span class="text-accent">Localização</span></h2>
+    </div>
+    <div class="contato-grid">
+      <div class="contato-info reveal reveal-delay-1">
+        <div class="info-card">
+          <h3>Informações da Empresa</h3>
+          <ul class="info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <div>
+                <span class="info-label">CNPJ</span>
+                <span class="info-value">02.965.685/0001-36</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+              <div>
+                <span class="info-label">Razão Social</span>
+                <span class="info-value">Drogaria Ajonas Ltda</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <div>
+                <span class="info-label">Endereço</span>
+                <span class="info-value">R. 15 de Novembro, 699 — Centro<br>Cravinhos — SP · CEP: 14.140-000</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <div>
+                <span class="info-label">Telefone</span>
+                <span class="info-value"> (16) 99363-5724</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <div>
+                <span class="info-label">E-mail</span>
+                <span class="info-value">andreajonas@erifarma.com.br</span>
+              </div>
+            </li>
+          </ul>
+          <a href="https://wa.me/5516993635724" target="_blank" class="btn-contato-whatsapp">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="contato-mapa reveal reveal-delay-2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3706.4!2d-47.7340!3d-21.3380!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDIwJzE2LjgiUyA0N8KwNDMnNTIuNCJX!5e0!3m2!1spt-BR!2sbr!4v1!5m2!1spt-BR!2sbr"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Erifarma Drogarias">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-e">E</span>rifarma Drogarias
+    </div>
+    <div class="footer-info">
+      <p>Drogaria Ajonas Ltda · CNPJ: 02.965.685/0001-36</p>
+      <p>R. 15 de Novembro, 699 — Centro · Cravinhos/SP</p>
+    </div>
+    <div class="footer-links">
+      <span>&copy; <span id="year"></span> Erifarma Drogarias. Todos os direitos reservados.</span>
+      <button id="privacyBtn" class="footer-privacy-btn">Política de Privacidade</button>
+    </div>
+  </div>
+</footer>
+
+<div id="privacyModal" class="modal hidden">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Política de Privacidade</h2>
+      <button id="closeModal" class="modal-close" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Última atualização:</strong> março de 2026</p>
+      <h3>1. Informações Gerais</h3>
+      <p>A Erifarma Drogarias (Drogaria Ajonas Ltda), com sede na R. 15 de Novembro, 699, Centro, Cravinhos/SP, comprometida com a transparência, elaborou esta Política de Privacidade para informar como tratamos as informações relacionadas ao uso deste site institucional.</p>
+      <h3>2. Coleta de Dados</h3>
+      <p>Este site é de caráter exclusivamente institucional e informativo. Não realizamos coleta, armazenamento ou processamento de dados pessoais dos visitantes. Não há formulários de cadastro, cookies de rastreamento ou ferramentas de análise comportamental instalados neste site.</p>
+      <h3>3. Contato via WhatsApp</h3>
+      <p>Ao clicar nos links de WhatsApp disponíveis neste site, você será redirecionado para o aplicativo WhatsApp, cujo uso está sujeito à política de privacidade do próprio serviço (Meta Platforms Inc.). Qualquer informação compartilhada nessa conversa é tratada de acordo com as boas práticas de atendimento ao cliente da Erifarma, sem fins comerciais não solicitados.</p>
+      <h3>4. Cookies</h3>
+      <p>Este site não utiliza cookies próprios ou de terceiros para rastreamento ou publicidade. Cookies técnicos essenciais para o funcionamento básico da página podem ser utilizados pelo navegador do usuário de forma autônoma.</p>
+      <h3>5. Links Externos</h3>
+      <p>Este site pode conter links para serviços de terceiros (como Google Maps e WhatsApp). A Erifarma não se responsabiliza pelas práticas de privacidade desses serviços, recomendando a leitura das respectivas políticas.</p>
+      <h3>6. Alterações desta Política</h3>
+      <p>Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos que os visitantes a consultem regularmente. Alterações significativas serão comunicadas de forma adequada.</p>
+      <h3>7. Contato</h3>
+      <p>Para dúvidas sobre esta política, entre em contato pelos canais disponíveis na seção "Contato" deste site ou pelo telefone (16) 99363-5724.</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
